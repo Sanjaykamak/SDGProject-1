@@ -1,0 +1,62 @@
+{
+  "accuracy": 0.87,
+  "roc_auc": 0.938301604278075,
+  "brier": 0.09754818823843812,
+  "n_train": 2800,
+  "n_test": 700,
+  "positive_rate": 0.6065714285714285,
+  "classification_report": {
+    "0": {
+      "precision": 0.815068493150685,
+      "recall": 0.8654545454545455,
+      "f1-score": 0.8395061728395061,
+      "support": 275.0
+    },
+    "1": {
+      "precision": 0.9093137254901961,
+      "recall": 0.8729411764705882,
+      "f1-score": 0.8907563025210085,
+      "support": 425.0
+    },
+    "accuracy": 0.87,
+    "macro avg": {
+      "precision": 0.8621911093204405,
+      "recall": 0.8691978609625668,
+      "f1-score": 0.8651312376802573,
+      "support": 700.0
+    },
+    "weighted avg": {
+      "precision": 0.8722888127853882,
+      "recall": 0.87,
+      "f1-score": 0.8706223230032754,
+      "support": 700.0
+    }
+  },
+  "feature_importances": {
+    "rainfall_mm": 0.3321743260092338,
+    "forecast_rainfall_mm": 0.18486031167460723,
+    "river_level": 0.12957300478995365,
+    "elevation_m": 0.043313808422415036,
+    "drainage_score": 0.04637161487865546,
+    "historical_flood_frequency": 0.042711537277958546,
+    "soil_saturation": 0.12145048569481035,
+    "population_density": 0.024737644139486686,
+    "distance_to_river": 0.03636837133609175,
+    "slope": 0.02594564443880803,
+    "land_use_code": 0.012493251337979572
+  },
+  "algorithm": "RandomForestClassifier",
+  "feature_names": [
+    "rainfall_mm",
+    "forecast_rainfall_mm",
+    "river_level",
+    "elevation_m",
+    "drainage_score",
+    "historical_flood_frequency",
+    "soil_saturation",
+    "population_density",
+    "distance_to_river",
+    "slope",
+    "land_use_code"
+  ]
+}
