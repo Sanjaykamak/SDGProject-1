@@ -1,0 +1,33 @@
+# Python virtual environments and caches
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local databases and uploads
+*.db
+*.sqlite3
+backend/data/uploads/
+backend/tests/test_floodsafe.db
+
+# Node / frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+
+# Environment files and OS/editor junk
+.env
+.env.local
+.DS_Store
+.idea/
+.vscode/
+*.log
